@@ -4,6 +4,8 @@ A dialog with every coding-agent harness Herdr knows, each a pixel pet at a desk
 
 ![Harness HQ](preview.png)
 
+This is the brief for building Harness HQ from an empty folder. The files in this repo are one build of it.
+
 ## What you see
 
 - A 1072 × 720 dialog, no frame, Pixel HQ style: 2 px notched boxes with a 2 px offset shadow (`#11111b`), JetBrains Mono, bold upper-case labels, Catppuccin Mocha (`#1e1e2e` fill, `#45475a` frames).
